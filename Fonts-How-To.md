@@ -1,8 +1,5 @@
-How to work with fonts in purePDF. Original can be found <a href="https://code.google.com/p/purepdf/wiki/FontsHowTo"> here. </a>
 
-#Welcome to the purePDF wiki!
-
-##How to work with fonts in purePDF 
+#How to work with fonts in purePDF. <a href="https://code.google.com/p/purepdf/wiki/FontsHowTo" font-size="12px"> Original Link. </a>
 
 ##Introduction
 There are different ways you can work with fonts in purePDF.

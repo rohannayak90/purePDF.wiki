@@ -1,8 +1,9 @@
 https://code.google.com/p/purepdf/wiki/AdvancedGradients
 
-Practical guide for creating gradients 
+# Practical guide for creating gradients 
+<a href="https://code.google.com/p/purepdf/wiki/AdvancedGradients"> Original Wiki Link. </a>
 
-#Introduction
+##Introduction
 In this example you can see how to create multiple gradient colors ( with more than 2 colors ).
 
 But let's say you want to recreate the same gradient ( with a custom matrix and rotation ) applied to a custom sprite with it's own custom matrix.

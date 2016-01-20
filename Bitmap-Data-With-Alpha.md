@@ -3,7 +3,7 @@
 ##Introduction
 This is a trick for insert a BitmapData with transparency into a pdf document without the need to convert it into PNG first.
 
-Details
+##Details
     /**
      * Create a transparent ImageElement
      * 

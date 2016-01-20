@@ -1,5 +1,4 @@
-##Project updates 
-<a href="https://code.google.com/p/purepdf/wiki/NewsAndUpdates">Original Wiki Link</a>
+##<a href="https://code.google.com/p/purepdf/wiki/NewsAndUpdates">Project updates</a>
 ##Updates
 This page contains all the recent project changes and updates
 

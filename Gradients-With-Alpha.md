@@ -17,40 +17,40 @@ With purepdf you can't create directly a gradient matrix using ARGB colors, but 
     cb.lineTo(x + width, y + height);
     cb.lineTo(x, y + height);
    
-// create template
-var template: PdfTemplate = cb.createTemplate(x+width, y+height);
+    // create template
+    var template: PdfTemplate = cb.createTemplate(x+width, y+height);
 
-// prepare the transparency group
-var transGroup: PdfTransparencyGroup = new PdfTransparencyGroup();
-transGroup.put(PdfName.CS, PdfName.DEVICERGB);
-transGroup.isolated = true;
-transGroup.knockout = false;
-template.group = transGroup;
+    // prepare the transparency group
+    var transGroup: PdfTransparencyGroup = new PdfTransparencyGroup();
+    transGroup.put(PdfName.CS, PdfName.DEVICERGB);
+    transGroup.isolated = true;
+    transGroup.knockout = false;
+    template.group = transGroup;
 
-// prepare the graphic state
-var gState: PdfGState = new PdfGState();
-var maskDict: PdfDictionary = new PdfDictionary();
-maskDict.put(PdfName.TYPE, PdfName.MASK);
-maskDict.put(PdfName.S, new PdfName("Luminosity"));
-maskDict.put(new PdfName("G"), template.indirectReference );
-gState.put(PdfName.SMASK, maskDict);
-cb.setGState(gState);
+    // prepare the graphic state
+    var gState: PdfGState = new PdfGState();
+    var maskDict: PdfDictionary = new PdfDictionary();
+    maskDict.put(PdfName.TYPE, PdfName.MASK);
+    maskDict.put(PdfName.S, new PdfName("Luminosity"));
+    maskDict.put(new PdfName("G"), template.indirectReference );
+    gState.put(PdfName.SMASK, maskDict);
+    cb.setGState(gState);
 
-var shading: PdfShading = PdfShading.complexAxial( 
+    var shading: PdfShading = PdfShading.complexAxial( 
         writer, 0, y, 0, height, 
         Vector.<RGBColor>([ new GrayColor(1), new GrayColor(0), new GrayColor(.5), new GrayColor(1), new GrayColor(1), new GrayColor(0.2), new GrayColor(1) ]),
         null
-);
-template.paintShading(shading);
+    );
+    template.paintShading(shading);
 
-// Draw the actual colour under the mask
-shading = PdfShading.complexAxial( 
+    // Draw the actual colour under the mask
+    shading = PdfShading.complexAxial( 
         writer, 0, y, 0, height,
         Vector.<RGBColor>([ RGBColor.YELLOW, RGBColor.BLACK, RGBColor.CYAN, RGBColor.GREEN, RGBColor.BLUE, RGBColor.ORANGE , RGBColor.MAGENTA ]),
         null
-);
+    );
 
-var axialPattern: PdfShadingPattern = new PdfShadingPattern( shading );
+    var axialPattern: PdfShadingPattern = new PdfShadingPattern( shading );
 
-cb.setShadingFill( axialPattern );
+    cb.setShadingFill( axialPattern );
     cb.fill();

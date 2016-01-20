@@ -1,15 +1,12 @@
-https://code.google.com/p/purepdf/wiki/PhotoAlbum
-
-Adobe AIR Application: Photo Album
-
-Introduction
+##<a href="https://code.google.com/p/purepdf/wiki/PhotoAlbum">Adobe AIR Application: Photo Album</a>
+##Introduction
 This is an example made in Adobe AIR about how to generate a photo album from an existing directory of images with page labels and transitions.
 
-Details
+##Details
 PhotoAlbum.mxml code. Just link the purePDF svn source library or the downloaded swc files and then paste this code in your air project.
 
-<?xml version="1.0" encoding="utf-8"?>
-<s:WindowedApplication xmlns:fx="http://ns.adobe.com/mxml/2009" 
+    <?xml version="1.0" encoding="utf-8"?>
+    <s:WindowedApplication xmlns:fx="http://ns.adobe.com/mxml/2009" 
                                            xmlns:s="library://ns.adobe.com/flex/spark" 
                                            xmlns:mx="library://ns.adobe.com/flex/mx"
                                            maxHeight="310"
@@ -251,4 +248,4 @@ PhotoAlbum.mxml code. Just link the purePDF svn source library or the downloaded
                 </mx:Form>
                 <mx:ProgressBar width="100%" mode="manual" id="progress" />
         </s:VGroup>
-</s:WindowedApplication>
+    </s:WindowedApplication>

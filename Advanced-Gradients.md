@@ -1,5 +1,3 @@
-https://code.google.com/p/purepdf/wiki/AdvancedGradients
-
 ##Practical guide for creating gradients 
 <a href="https://code.google.com/p/purepdf/wiki/AdvancedGradients"> Original Wiki Link. </a>
 

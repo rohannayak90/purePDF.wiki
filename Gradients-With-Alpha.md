@@ -1,5 +1,4 @@
-##How to create gradients with different color alpha 
-<a href="https://code.google.com/p/purepdf/wiki/GradientsWithAlpha">Original Wiki Link.</a>
+##<a href="https://code.google.com/p/purepdf/wiki/GradientsWithAlpha">How to create gradients with different color alpha</a>
 
 ##Introduction
 Here's how to create a linear gradient with different colors. Each color has its own alpha value.

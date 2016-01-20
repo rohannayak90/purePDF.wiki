@@ -12,7 +12,8 @@ Using one of the built-in fonts. First of all you need to link the purePDFFont.s
 
 If you wan to register one of the builtin fonts (Helvetica, Courier, Times, Symbol or ZapfDingbats) this is the code to use:
 
-FontsResourceFactory.getInstance().registerFont( BaseFont.HELVETICA, new BuiltinFonts.HELVETICA() );
+    FontsResourceFactory.getInstance().registerFont( BaseFont.HELVETICA, new BuiltinFonts.HELVETICA() );
+
 That's all. In fact, when you'll add some text in purePDF without specify the font to use, Helvetica will be used as default font. For this reason you need to have at least Helvetica defined when dealing with text.
 
 and this is the basic example to work with fonts:

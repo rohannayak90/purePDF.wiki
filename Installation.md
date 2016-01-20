@@ -1,5 +1,4 @@
-##purepdf compilation with ant.
-<a href="https://code.google.com/p/purepdf/wiki/Installation">Original Wiki Link</a>
+##<a href="https://code.google.com/p/purepdf/wiki/Installation">purepdf compilation with ant.</a>
 ##Introduction
 purepdf it's compiled using ant. Download and install apache ant, then download flexTaks and ant-contrib ant tasks.
 

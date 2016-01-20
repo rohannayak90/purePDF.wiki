@@ -1,18 +1,18 @@
-https://code.google.com/p/purepdf/wiki/BitmapDataWithAlpha
-
-#Introduction
+##BitmapData with transparency. 
+<a href="https://code.google.com/p/purepdf/wiki/BitmapDataWithAlpha"> Original Wiki Link. </a>
+##Introduction
 This is a trick for insert a BitmapData with transparency into a pdf document without the need to convert it into PNG first.
 
 Details
-/**
- * Create a transparent ImageElement
- * 
- * An ImageElement with the input bitmapdata RGB informations will be
- * created and an ImageElement will be used as mask ( using the alpha info from the bitmapdata )
- * If the input bitmapdata is not transparent a regular ImageElement will be returned. 
- */
-protected function createTransparentImageElement( bitmap: BitmapData ): ImageElement
-{
+    /**
+     * Create a transparent ImageElement
+     * 
+     * An ImageElement with the input bitmapdata RGB informations will be
+     * created and an ImageElement will be used as mask ( using the alpha info from the bitmapdata )
+     * If the input bitmapdata is not transparent a regular ImageElement will be returned. 
+     */
+    protected function createTransparentImageElement( bitmap: BitmapData ): ImageElement
+    {
         var output: ByteArray = new ByteArray();
         var transparency: ByteArray = new ByteArray();
         var input: ByteArray = bitmap.getPixels( bitmap.rect );
@@ -42,4 +42,4 @@ protected function createTransparentImageElement( bitmap: BitmapData ): ImageEle
                 image.imageMask = mask;
         }
         return image;
-}
+    }

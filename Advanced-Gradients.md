@@ -1,5 +1,4 @@
-##Practical guide for creating gradients 
-<a href="https://code.google.com/p/purepdf/wiki/AdvancedGradients"> Original Wiki Link. </a>
+##<a href="https://code.google.com/p/purepdf/wiki/AdvancedGradients">Practical guide for creating gradients</a>
 
 ###Introduction
 In this example you can see how to create multiple gradient colors ( with more than 2 colors ).

@@ -14,8 +14,8 @@ That's all. In fact, when you'll add some text in purePDF without specify the fo
 
 and this is the basic example to work with fonts:
 
-package
-{
+    package
+    {
         import flash.display.Sprite;
         import flash.events.Event;
         import flash.events.MouseEvent;
@@ -85,13 +85,13 @@ package
 ###Example 2 ( embed a font )
 You can also decide to use a different font rather that one of the builtin fonts. To do that you need to include the font file in the code ( using the Embed directive, or loading the bytearray font ). The font then can be used. Moreover you can embed or not the font file in the final pdf document. If you don't want to embed that, only users with that font installed will see the correct text. This is the code to embed a font:
 
-var bf: BaseFont = BaseFont.createFont("CarolinaLTStd.otf", BaseFont.CP1252, BaseFont.EMBEDDED );
+    var bf: BaseFont = BaseFont.createFont("CarolinaLTStd.otf", BaseFont.CP1252, BaseFont.EMBEDDED );
 With BaseFont.EMBEDDED you will embed the font, otherwise use BaseFont.NOT_EMBEDDED. The second parameter tells to purePDF which is the encoding of that font. In this case "cp-1252".
 
 And this is the code example:
 
-package wiki
-{
+    package wiki
+    {
         import flash.display.Sprite;
         import flash.events.Event;
         import flash.events.MouseEvent;
@@ -115,7 +115,8 @@ package wiki
                 private var buffer: ByteArray;
                 
                 // embed the otf font file
-                [Embed(source="/Users/alessandro/Library/Fonts/CarolinaLTStd.otf", mimeType="application/octet-stream")] private var cls1: Class;
+                [Embed(source="/Users/alessandro/Library/Fonts/CarolinaLTStd.otf", mimeType="application/octet-stream")]
+                private var cls1: Class;
                 
                 public function FontHowTo2()
                 {
@@ -155,8 +156,8 @@ package wiki
 ####Unicode
 In case you need to write unicode text you will also need a unicode capable font file. Pay attention to the encoding used within BaseFont.create example:
 
-package wiki
-{
+    package wiki
+    {
         import flash.display.Sprite;
         import flash.events.Event;
         import flash.events.MouseEvent;

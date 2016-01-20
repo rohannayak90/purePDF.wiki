@@ -1,6 +1,7 @@
-https://code.google.com/p/purepdf/wiki/GradientsWithAlpha
+##How to create gradients with different color alpha 
+<a href="https://code.google.com/p/purepdf/wiki/GradientsWithAlpha">Original Wiki Link.</a>
 
-# Introduction
+##Introduction
 Here's how to create a linear gradient with different colors. Each color has its own alpha value.
 
 This is an example output: http://www.sephiroth.it/purepdf/pdfs/ShadingGradientTransparency.pdf
@@ -8,14 +9,14 @@ This is an example output: http://www.sephiroth.it/purepdf/pdfs/ShadingGradientT
 Details
 With purepdf you can't create directly a gradient matrix using ARGB colors, but you have to use a mask which defines the opacity of the desired shape. Here an example code:
 
-var cb: PdfContentByte = document.getDirectContent();
-
-// prepare the gradient box path
-cb.moveTo(x, y);
-cb.lineTo(x + width, y);
-cb.lineTo(x + width, y + height);
-cb.lineTo(x, y + height);
-
+    var cb: PdfContentByte = document.getDirectContent();
+    
+    // prepare the gradient box path
+    cb.moveTo(x, y);
+    cb.lineTo(x + width, y);
+    cb.lineTo(x + width, y + height);
+    cb.lineTo(x, y + height);
+   
 // create template
 var template: PdfTemplate = cb.createTemplate(x+width, y+height);
 
@@ -52,4 +53,4 @@ shading = PdfShading.complexAxial(
 var axialPattern: PdfShadingPattern = new PdfShadingPattern( shading );
 
 cb.setShadingFill( axialPattern );
-cb.fill();
+    cb.fill();

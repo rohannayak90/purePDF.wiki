@@ -1,5 +1,4 @@
-##What is PdfLayerMembership and how to use it 
-<a href="https://code.google.com/p/purepdf/wiki/LayerMembership">Original Wiki Link</a>
+##<a href="https://code.google.com/p/purepdf/wiki/LayerMembership">What is PdfLayerMembership and how to use it</a>
 ##Introduction
 With PdfLayerMembership you can provide optional contents to a pdf document. PdfLayerMembership can be used like a PdfLayer, so you can draw everything you want in it.
 

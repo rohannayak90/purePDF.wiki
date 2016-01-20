@@ -1,13 +1,13 @@
 Taken from https://code.google.com/p/purepdf/wiki/FontsHowTo 
 
-Welcome to the purePDF wiki!
+#Welcome to the purePDF wiki!
 
-How to work with fonts in purePDF 
+##How to work with fonts in purePDF 
 
-Introduction
+##Introduction
 There are different ways you can work with fonts in purePDF.
 
-Example 1 (Basic fonts)
+###Example 1 (Basic fonts)
 Using one of the built-in fonts. First of all you need to link the purePDFFont.swc file (if you're not using the source). For the installation please refer to the Installation page. When working with text you need always to have at least one font defined. If there's no font defined, an error will occur. In order to register a font you will use the FontsResourceFactory class.
 
 If you wan to register one of the builtin fonts (Helvetica, Courier, Times, Symbol or ZapfDingbats) this is the code to use:
@@ -86,7 +86,7 @@ package
         }
     }
 
-Example 2 ( embed a font )
+###Example 2 ( embed a font )
 You can also decide to use a different font rather that one of the builtin fonts. To do that you need to include the font file in the code ( using the Embed directive, or loading the bytearray font ). The font then can be used. Moreover you can embed or not the font file in the final pdf document. If you don't want to embed that, only users with that font installed will see the correct text. This is the code to embed a font:
 
 var bf: BaseFont = BaseFont.createFont("CarolinaLTStd.otf", BaseFont.CP1252, BaseFont.EMBEDDED );
@@ -156,7 +156,7 @@ package wiki
         }
     }
 
-Unicode
+####Unicode
 In case you need to write unicode text you will also need a unicode capable font file. Pay attention to the encoding used within BaseFont.create example:
 
 package wiki
@@ -240,7 +240,7 @@ now you can write your unicode text in this way:
     var font: Font = new Font( -1. -1, 32, -1, null, bf );
     document.add( new Paragraph("\u5341\u950a\u57cb\u4f0f", font));
 
-A couple of examples: here and here
+###A couple of examples: here and here
 
 RTL ( Right to left writing )
 Some languages requires rtl writing. purepdf supports that. In that case you can't directly add the Paragraph/Phrase or Chunk to the pdf document, but you need to use ColumnText. example:

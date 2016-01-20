@@ -1,5 +1,4 @@
-##Example usage. 
-<a href="https://code.google.com/p/purepdf/wiki/Examples"> Original Wiki Link. </a>
+##<a href="https://code.google.com/p/purepdf/wiki/Examples">Example usage.</a>
 ##Introduction
 Most of the purepdf usages are explained in the example source folder
 

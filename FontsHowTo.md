@@ -1,3 +1,5 @@
+Taken from https://code.google.com/p/purepdf/wiki/FontsHowTo 
+
 Welcome to the purePDF wiki!
 
 How to work with fonts in purePDF 
@@ -251,4 +253,3 @@ Some languages requires rtl writing. purepdf supports that. In that case you can
     p.alignment = Element.ALIGN_LEFT;
                             
     ColumnText.showTextAligned( cb, Element.ALIGN_RIGHT, p, document.pageSize.width - 36, document.pageSize.height - 72, 0, PdfWriter.RUN_DIRECTION_RTL, 0);
-

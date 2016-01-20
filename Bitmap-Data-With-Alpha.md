@@ -1,5 +1,4 @@
-##BitmapData with transparency. 
-<a href="https://code.google.com/p/purepdf/wiki/BitmapDataWithAlpha"> Original Wiki Link. </a>
+##<a href="https://code.google.com/p/purepdf/wiki/BitmapDataWithAlpha">BitmapData with transparency.</a>
 ##Introduction
 This is a trick for insert a BitmapData with transparency into a pdf document without the need to convert it into PNG first.
 

@@ -1,6 +1,6 @@
 Welcome to the purePDF wiki!
 
-This wiki has been taken from the original location https://code.google.com/p/purepdf/w/list
+This wiki has been taken from the original location https://code.google.com/archive/p/purepdf/wikis
 
 ####Pages List:
 + <a href="https://github.com/sephiroth74/purePDF/wiki/Advanced-Gradients">Advanced Gradients</a>
